@@ -1,8 +1,10 @@
 # Emberline Tactics
 
-![Emberline Tactics](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
-![Rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Humaedi95/best-turn-based-tactics-game-20261213-1600/rank.svg)
-![Reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Humaedi95/best-turn-based-tactics-game-20261213-1600/reward.svg)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Humaedi95/best-turn-based-tactics-game-20261213-1600/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Humaedi95/best-turn-based-tactics-game-20261213-1600/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+
+Play it on the [make.fun bounty page](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600) — a $100 prize for the best turn-based tactics game.
 
 A turn-based tactics game built for the make.fun bounty **"Make the best turn-based tactics game"**. Command a squad of five heroes — Bara the Vanguard, Raka the Blade, Sela the Ranger, Nyala the Sparkweaver and Tirta the Medic — across a burning 10×8 grid and defeat all five ember foes before your squad falls.
 
